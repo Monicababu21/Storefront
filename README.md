@@ -1,16 +1,46 @@
-# React + Vite
+# Storefront
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive React e-commerce storefront built with **Vite**, **React Router**, and the **Context API**, consuming live product data from the **Fake Store API** with **Earthy Tones** styling and Indian Rupee (`₹`) price formatting.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Product Catalog & Discovery:** Browse products fetched from the Fake Store API, filter by category pills or dropdown, search by title, and sort by price (Low to High / High to Low).
+- **Interactive Hero Banner:** Compact-width, tall hero showcase featuring category shortcuts and a **Deal of the Day** spotlight card with quick add-to-cart support.
+- **Product Details:** Dedicated product page (`/product/:id`) with full description, ratings, quantity selector, wishlist toggle, and related category items.
+- **Shopping Cart & Checkout Flow:** Add items, adjust quantities (`−` / `+`), remove items or clear the cart, view live totals in `₹`, and submit a client-side checkout form with an order confirmation summary.
+- **Saved Wishlist:** Bookmark and unbookmark products from cards or product details, and move individual or all saved items into the cart.
+- **Persistence & Feedback:** Cart and wishlist items persist in `localStorage` across page reloads, paired with toast notifications and loading/error/404 states.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework & Build Tool:** React, Vite
+- **Routing:** React Router (`react-router-dom`)
+- **State Management:** React Context API + `localStorage`
+- **Styling:** Custom CSS with Earthy Tones design tokens (`#D7CCC8`, `#EFEBE9`, warm brown/clay accents)
+- **API & Currency:** Fake Store API (`https://fakestoreapi.com`) formatted in INR (`₹`) via `Intl.NumberFormat("en-IN")`
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+src/
+├── context/
+│   └── CartContext.jsx
+├── components/
+│   ├── Navbar.jsx
+│   ├── HeroBanner.jsx
+│   ├── ProductCard.jsx
+│   ├── Toast.jsx
+│   ├── Loader.jsx
+│   ├── ErrorMessage.jsx
+│   └── Footer.jsx
+├── pages/
+│   ├── Home.jsx
+│   ├── ProductDetails.jsx
+│   ├── Cart.jsx
+│   ├── Wishlist.jsx
+│   └── NotFound.jsx
+├── utils/
+│   └── formatPrice.js
+├── App.jsx
+├── App.css
+└── main.jsx
