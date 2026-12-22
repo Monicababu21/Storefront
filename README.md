@@ -2,6 +2,10 @@
 
 A responsive React e-commerce storefront built with **Vite**, **React Router**, and the **Context API**, consuming live product data from the **Fake Store API** with **Earthy Tones** styling and Indian Rupee (`₹`) price formatting.
 
+## Live Demo
+
+- **Vercel Deployment:** `https://storefront-three-khaki.vercel.app/`
+
 ## Features
 
 - **Product Catalog & Discovery:** Browse products fetched from the Fake Store API, filter by category pills or dropdown, search by title, and sort by price (Low to High / High to Low).
@@ -18,6 +22,7 @@ A responsive React e-commerce storefront built with **Vite**, **React Router**, 
 - **State Management:** React Context API + `localStorage`
 - **Styling:** Custom CSS with Earthy Tones design tokens (`#D7CCC8`, `#EFEBE9`, warm brown/clay accents)
 - **API & Currency:** Fake Store API (`https://fakestoreapi.com`) formatted in INR (`₹`) via `Intl.NumberFormat("en-IN")`
+- **Hosting:** Vercel
 
 ## Project Structure
 
